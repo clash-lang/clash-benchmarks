@@ -1,0 +1,19 @@
+{
+  "base": "9335d2299f18369adce74c673407708bce701754",
+  "commits": [
+    {
+      "date": "2026-12-02",
+      "sha": "72de7b46b1cbf86de3d54482952291993be2c892",
+      "subject": "Share the case subject of a lifted non-representable binder"
+    },
+    {
+      "date": "2026-12-02",
+      "sha": "f05c95202863300a546f95ed7a34b781c7c056a4",
+      "subject": "Name the test after #3577; add issue and PR to the changelog"
+    }
+  ],
+  "pr": 3578,
+  "ref": "lucas/nonrep-lazy-pattern-sharing",
+  "repo": "clash-lang/clash-compiler",
+  "updated": "2026-12-03T10:32:28+00:00"
+}
