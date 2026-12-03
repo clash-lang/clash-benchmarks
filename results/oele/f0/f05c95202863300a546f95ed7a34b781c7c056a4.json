@@ -1,0 +1,100 @@
+{
+  "clash": {
+    "commit": "f05c95202863300a546f95ed7a34b781c7c056a4",
+    "committer_date": "2026-12-02",
+    "parents": [
+      "72de7b46b1cbf86de3d54482952291993be2c892"
+    ],
+    "ref": "lucas/nonrep-lazy-pattern-sharing",
+    "repo": "clash-lang/clash-compiler",
+    "subject": "Name the test after #3577; add issue and PR to the changelog"
+  },
+  "machine": "oele",
+  "normalization": {
+    "benchmarks": {
+      "benchmark/tests/BundleMapRepeat.hs": {
+        "alloc_bytes": 30335338.01956947,
+        "gc_wall_s": 4.3839530332679343e-07,
+        "mean_s": 0.00914294618446416,
+        "mut_wall_s": 0.009142348559686885,
+        "stddev_s": 5.2122916479737295e-05
+      },
+      "benchmark/tests/PipelinesViaFolds.hs": {
+        "alloc_bytes": 451885525.1111111,
+        "gc_wall_s": 0.00016774169444444542,
+        "mean_s": 0.12182934296544685,
+        "mut_wall_s": 0.1216504969722221,
+        "stddev_s": 0.00022257569715226078
+      },
+      "examples/FIR.hs": {
+        "alloc_bytes": 26853758.91965812,
+        "gc_wall_s": 0.0,
+        "mean_s": 0.008471858405914688,
+        "mut_wall_s": 0.00843554413846154,
+        "stddev_s": 0.00013807770114324222
+      },
+      "examples/Queens.hs": {
+        "alloc_bytes": 15088972.903934127,
+        "gc_wall_s": 0.0,
+        "mean_s": 0.004491556660111113,
+        "mut_wall_s": 0.0044790830375114376,
+        "stddev_s": 7.114839354799419e-05
+      },
+      "examples/Reducer.hs": {
+        "alloc_bytes": 1389859661.6,
+        "gc_wall_s": 0.002923225000000007,
+        "mean_s": 0.36604479195860523,
+        "mut_wall_s": 0.3631216923000002,
+        "stddev_s": 0.0004496488959637516
+      },
+      "tests/shouldwork/Basic/AES.hs": {
+        "alloc_bytes": 421280201.6,
+        "gc_wall_s": 0.00012478933333333794,
+        "mean_s": 0.1031898205092167,
+        "mut_wall_s": 0.10310375895555587,
+        "stddev_s": 0.0003716276289176051
+      },
+      "tests/shouldwork/Basic/T1354B.hs": {
+        "alloc_bytes": 51643245.74891775,
+        "gc_wall_s": 1.0287792207793711e-06,
+        "mean_s": 0.020679193545435785,
+        "mut_wall_s": 0.020643014731601666,
+        "stddev_s": 0.00013072108425544896
+      }
+    },
+    "skip_reason": null,
+    "status": "ok"
+  },
+  "run": {
+    "date": "2026-12-03T10:38:38+00:00",
+    "quick": false,
+    "trigger": "dispatch",
+    "workflow_run_url": "https://github.com/clash-lang/clash-benchmarks/actions/runs/47086988007"
+  },
+  "schema_version": 4,
+  "toolchain": {
+    "container": "ghcr.io/clash-lang/nixos-bittide-hardware:2026-05-11",
+    "ghc_version": "9.10.3"
+  },
+  "wire_demo": {
+    "bittide_rev": "bea4b627b2daaba2009d52e73b7c709d859094e8",
+    "overlays": [],
+    "runs": [
+      {
+        "alloc_bytes": 108411165080,
+        "gc_cpu_s": 8.911,
+        "gc_wall_s": 5.96,
+        "max_live_bytes": 596018688,
+        "mut_cpu_s": 41.838,
+        "mut_wall_s": 40.528,
+        "netlist_s": 1.732,
+        "normalization_s": 33.767,
+        "num_gcs": 2593,
+        "peak_mb": 1673,
+        "total_s": 41.067
+      }
+    ],
+    "skip_reason": null,
+    "status": "ok"
+  }
+}
