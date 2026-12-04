@@ -23,12 +23,17 @@
     },
     {
       "date": "2026-12-04",
-      "sha": "ae78f25204ca25b782b43c888b98bd43d68fa62c",
+      "sha": "39afe42fe7a12be222236fd20437a0aafef6e67e",
       "subject": "Split the representable fields off a non-representable let-binder"
+    },
+    {
+      "date": "2026-12-04",
+      "sha": "f1678b709b61a5ff9e25ba248b49f60b941d39d7",
+      "subject": "Merge equal cyclic let-binders in `simpleCSE`"
     }
   ],
   "pr": null,
   "ref": "martijn/pr-3578-experiments",
   "repo": "clash-lang/clash-compiler",
-  "updated": "2026-12-04T07:01:52+00:00"
+  "updated": "2026-12-04T07:09:18+00:00"
 }
