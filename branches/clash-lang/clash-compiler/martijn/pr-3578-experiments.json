@@ -15,10 +15,15 @@
       "date": "2026-12-03",
       "sha": "87c86d01d7aa767595b96340135613144fbf89a9",
       "subject": "Count copies instead of uses in `inlineCleanup`"
+    },
+    {
+      "date": "2026-12-03",
+      "sha": "94933ba0ed8a4eaa3a362b98e591e425a05c73e0",
+      "subject": "Only inline work-free constructor applications at every use in `inlineCleanup`"
     }
   ],
   "pr": null,
   "ref": "martijn/pr-3578-experiments",
   "repo": "clash-lang/clash-compiler",
-  "updated": "2026-12-04T06:49:12+00:00"
+  "updated": "2026-12-04T06:55:52+00:00"
 }
