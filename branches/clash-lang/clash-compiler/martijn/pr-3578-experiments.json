@@ -10,10 +10,15 @@
       "date": "2026-12-03",
       "sha": "5deafbf4c08a3e58fa909807797c0e3f1da1f5d2",
       "subject": "Separate the inlining rules of `inlineCleanup` from their use counts"
+    },
+    {
+      "date": "2026-12-03",
+      "sha": "87c86d01d7aa767595b96340135613144fbf89a9",
+      "subject": "Count copies instead of uses in `inlineCleanup`"
     }
   ],
   "pr": null,
   "ref": "martijn/pr-3578-experiments",
   "repo": "clash-lang/clash-compiler",
-  "updated": "2026-12-04T06:42:38+00:00"
+  "updated": "2026-12-04T06:49:12+00:00"
 }
