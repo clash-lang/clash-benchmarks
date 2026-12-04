@@ -5,10 +5,15 @@
       "date": "2026-12-03",
       "sha": "61f80834dd9ad6afd29b019e3148ae15cd13bd4c",
       "subject": "Expose known constructors to `caseCon` in `inlineCleanup` without inlining them"
+    },
+    {
+      "date": "2026-12-03",
+      "sha": "5deafbf4c08a3e58fa909807797c0e3f1da1f5d2",
+      "subject": "Separate the inlining rules of `inlineCleanup` from their use counts"
     }
   ],
   "pr": null,
   "ref": "martijn/pr-3578-experiments",
   "repo": "clash-lang/clash-compiler",
-  "updated": "2026-12-04T06:36:18+00:00"
+  "updated": "2026-12-04T06:42:38+00:00"
 }
