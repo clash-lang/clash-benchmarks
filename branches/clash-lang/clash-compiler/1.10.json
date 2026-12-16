@@ -625,10 +625,15 @@
       "date": "2026-11-25",
       "sha": "ce3da26447a29a0538a9170fa2110407c7a75d2e",
       "subject": "Keep argument names after a let when Clash specializes a function (#3552) (#3554)"
+    },
+    {
+      "date": "2026-12-16",
+      "sha": "ae95d0227def912c4a157fa680ad2619b500cb17",
+      "subject": "Merge pull request #3591 from clash-lang/mergify/copy/1.10/pr-3581"
     }
   ],
   "pr": null,
   "ref": "1.10",
   "repo": "clash-lang/clash-compiler",
-  "updated": "2026-11-25T17:44:18+00:00"
+  "updated": "2026-12-16T18:25:41+00:00"
 }
