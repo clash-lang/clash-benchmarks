@@ -635,10 +635,15 @@
       "date": "2026-12-17",
       "sha": "ca5ed2f2b74aaeeaf62d58e4d5912bd923093085",
       "subject": "Evaluate `annotateReg` attributes with unnormalized bindings (#3594) (#3596)"
+    },
+    {
+      "date": "2026-12-17",
+      "sha": "dbf4a964e94e406f6debf034454c9823b8f6e72c",
+      "subject": "Merge pull request #3597 from clash-lang/mergify/copy/1.10/pr-3588"
     }
   ],
   "pr": null,
   "ref": "1.10",
   "repo": "clash-lang/clash-compiler",
-  "updated": "2026-12-17T19:29:04+00:00"
+  "updated": "2026-12-17T23:01:27+00:00"
 }
