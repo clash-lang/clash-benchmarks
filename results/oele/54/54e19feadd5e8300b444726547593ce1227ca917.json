@@ -1,0 +1,100 @@
+{
+  "clash": {
+    "commit": "54e19feadd5e8300b444726547593ce1227ca917",
+    "committer_date": "2026-12-16",
+    "parents": [
+      "41f5b5c94b3c0e83869df08e6490d9a7deb0929d"
+    ],
+    "ref": "fix/3584-opaque-waveform-sfixed",
+    "repo": "clash-lang/clash-compiler",
+    "subject": "Fail in ANF instead of leaving pattern variables free"
+  },
+  "machine": "oele",
+  "normalization": {
+    "benchmarks": {
+      "benchmark/tests/BundleMapRepeat.hs": {
+        "alloc_bytes": 30220831.78082192,
+        "gc_wall_s": 4.2996281800393603e-07,
+        "mean_s": 0.009198837875288213,
+        "mut_wall_s": 0.00917168844227008,
+        "stddev_s": 9.574746997703268e-05
+      },
+      "benchmark/tests/PipelinesViaFolds.hs": {
+        "alloc_bytes": 451707937.3333333,
+        "gc_wall_s": 0.0001810110833333304,
+        "mean_s": 0.1220349439433665,
+        "mut_wall_s": 0.12186298052777783,
+        "stddev_s": 0.0001553239310464513
+      },
+      "examples/FIR.hs": {
+        "alloc_bytes": 26758329.285470087,
+        "gc_wall_s": 0.0,
+        "mean_s": 0.008427894649253576,
+        "mut_wall_s": 0.008400181875213675,
+        "stddev_s": 9.017508645413835e-05
+      },
+      "examples/Queens.hs": {
+        "alloc_bytes": 15105048.885635864,
+        "gc_wall_s": 0.0,
+        "mean_s": 0.004457698377025713,
+        "mut_wall_s": 0.004454424960658733,
+        "stddev_s": 6.0659247656322936e-05
+      },
+      "examples/Reducer.hs": {
+        "alloc_bytes": 1389987613.6,
+        "gc_wall_s": 0.002903471299999999,
+        "mean_s": 0.37550615806442994,
+        "mut_wall_s": 0.3705546537000002,
+        "stddev_s": 0.01853493693153703
+      },
+      "tests/shouldwork/Basic/AES.hs": {
+        "alloc_bytes": 421043369.7777778,
+        "gc_wall_s": 0.00012460262222222518,
+        "mean_s": 0.10334598672809489,
+        "mut_wall_s": 0.10322944775555559,
+        "stddev_s": 0.0002050435104476743
+      },
+      "tests/shouldwork/Basic/T1354B.hs": {
+        "alloc_bytes": 51876647.134199135,
+        "gc_wall_s": 2.9528268398270345e-06,
+        "mean_s": 0.020635790656128996,
+        "mut_wall_s": 0.020608523913419968,
+        "stddev_s": 0.00011625078867795372
+      }
+    },
+    "skip_reason": null,
+    "status": "ok"
+  },
+  "run": {
+    "date": "2026-12-17T13:41:02+00:00",
+    "quick": false,
+    "trigger": "schedule",
+    "workflow_run_url": "https://github.com/clash-lang/clash-benchmarks/actions/runs/50064451754"
+  },
+  "schema_version": 4,
+  "toolchain": {
+    "container": "ghcr.io/clash-lang/nixos-bittide-hardware:2026-05-11",
+    "ghc_version": "9.10.3"
+  },
+  "wire_demo": {
+    "bittide_rev": "bea4b627b2daaba2009d52e73b7c709d859094e8",
+    "overlays": [],
+    "runs": [
+      {
+        "alloc_bytes": 109036412280,
+        "gc_cpu_s": 8.462,
+        "gc_wall_s": 5.565,
+        "max_live_bytes": 601595464,
+        "mut_cpu_s": 41.228,
+        "mut_wall_s": 39.955,
+        "netlist_s": 1.673,
+        "normalization_s": 32.908,
+        "num_gcs": 2305,
+        "peak_mb": 1685,
+        "total_s": 40.103
+      }
+    ],
+    "skip_reason": null,
+    "status": "ok"
+  }
+}
