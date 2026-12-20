@@ -1,0 +1,14 @@
+{
+  "base": "3a9c7e98483a2263703dcd8add916439c93797d1",
+  "commits": [
+    {
+      "date": "2026-12-20",
+      "sha": "2f27878babfd903e83b24f76ffb8a7bf9d65b630",
+      "subject": "Unroll `<*>` chains over vectors without copying the inner vectors"
+    }
+  ],
+  "pr": null,
+  "ref": "martijn/fix-applicative-vec-blowup",
+  "repo": "clash-lang/clash-compiler",
+  "updated": "2026-12-20T14:34:06+00:00"
+}
