@@ -1,0 +1,14 @@
+{
+  "base": "3a9c7e98483a2263703dcd8add916439c93797d1",
+  "commits": [
+    {
+      "date": "2026-12-20",
+      "sha": "a11e7ddfae7960dd132f7d752de8fac7e6b62591",
+      "subject": "Look through non-representable `map`/`zipWith` when unrolling vectors"
+    }
+  ],
+  "pr": null,
+  "ref": "martijn/tmp-fuse-nonrep-vec-on-3a9c7e984",
+  "repo": "clash-lang/clash-compiler",
+  "updated": "2026-12-20T14:45:18+00:00"
+}
