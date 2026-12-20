@@ -1,0 +1,19 @@
+{
+  "base": "3a9c7e98483a2263703dcd8add916439c93797d1",
+  "commits": [
+    {
+      "date": "2026-12-20",
+      "sha": "2f27878babfd903e83b24f76ffb8a7bf9d65b630",
+      "subject": "Unroll `<*>` chains over vectors without copying the inner vectors"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "15d3b58b033ee69feb922591d626e84582034912",
+      "subject": "Retry a `let`'s rewrites after its bindings changed in `topdown`"
+    }
+  ],
+  "pr": null,
+  "ref": "martijn/tmp-applicative-vec-let-retry",
+  "repo": "clash-lang/clash-compiler",
+  "updated": "2026-12-20T16:44:42+00:00"
+}
