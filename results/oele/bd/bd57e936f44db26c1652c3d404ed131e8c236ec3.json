@@ -1,0 +1,86 @@
+{
+  "clash": {
+    "commit": "bd57e936f44db26c1652c3d404ed131e8c236ec3",
+    "committer_date": "2026-12-20",
+    "parents": [
+      "c78e84a562ca25dc52406f015a4daabdd5234f1f"
+    ],
+    "ref": "martijn/keep-casts",
+    "repo": "clash-lang/clash-compiler",
+    "subject": "Netlist: compile non-ANF single-alternative cases via projections"
+  },
+  "machine": "oele",
+  "normalization": {
+    "benchmarks": {
+      "benchmark/tests/BundleMapRepeat.hs": {
+        "alloc_bytes": 30583018.677103717,
+        "gc_wall_s": 4.872191780821679e-07,
+        "mean_s": 0.009238340321353853,
+        "mut_wall_s": 0.009221497454011742,
+        "stddev_s": 6.978101665673094e-05
+      },
+      "benchmark/tests/PipelinesViaFolds.hs": {
+        "alloc_bytes": 563255554.0,
+        "gc_wall_s": 0.00034909785714285727,
+        "mean_s": 0.1607564970185714,
+        "mut_wall_s": 0.16033345071428556,
+        "stddev_s": 0.006644592712190514
+      },
+      "examples/FIR.hs": {
+        "alloc_bytes": 29549028.962818004,
+        "gc_wall_s": 4.7131311154597193e-07,
+        "mean_s": 0.009552733913662155,
+        "mut_wall_s": 0.009571494320939336,
+        "stddev_s": 0.00046606811483234284
+      },
+      "examples/Queens.hs": {
+        "alloc_bytes": 8563152.171793384,
+        "gc_wall_s": 0.0,
+        "mean_s": 0.002891508560645959,
+        "mut_wall_s": 0.002885716147417294,
+        "stddev_s": 4.3374005090631396e-05
+      },
+      "examples/Reducer.hs": {
+        "alloc_bytes": 1135816151.4666667,
+        "gc_wall_s": 0.002221560533333337,
+        "mean_s": 0.28933612020686267,
+        "mut_wall_s": 0.2887537904000001,
+        "stddev_s": 0.004149983404083139
+      },
+      "tests/shouldwork/Basic/AES.hs": {
+        "alloc_bytes": 421079529.7777778,
+        "gc_wall_s": 0.0001454434444444461,
+        "mean_s": 0.1064473004550944,
+        "mut_wall_s": 0.10608697668888883,
+        "stddev_s": 0.0007118573209219852
+      },
+      "tests/shouldwork/Basic/T1354B.hs": {
+        "alloc_bytes": 54391156.571428575,
+        "gc_wall_s": 2.385852380952051e-06,
+        "mean_s": 0.02257345506219386,
+        "mut_wall_s": 0.02257094667142855,
+        "stddev_s": 0.000721941428916764
+      }
+    },
+    "skip_reason": null,
+    "status": "ok"
+  },
+  "run": {
+    "date": "2026-12-20T22:55:58+00:00",
+    "quick": false,
+    "trigger": "schedule",
+    "workflow_run_url": "https://github.com/clash-lang/clash-benchmarks/actions/runs/50689339508"
+  },
+  "schema_version": 4,
+  "toolchain": {
+    "container": "ghcr.io/clash-lang/nixos-bittide-hardware:2026-05-11",
+    "ghc_version": "9.10.3"
+  },
+  "wire_demo": {
+    "bittide_rev": "bea4b627b2daaba2009d52e73b7c709d859094e8",
+    "overlays": [],
+    "runs": [],
+    "skip_reason": "wireDemo HDL generation failed",
+    "status": "skipped"
+  }
+}
