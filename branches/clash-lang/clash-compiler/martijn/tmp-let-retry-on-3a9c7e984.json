@@ -1,0 +1,14 @@
+{
+  "base": "3a9c7e98483a2263703dcd8add916439c93797d1",
+  "commits": [
+    {
+      "date": "2026-12-20",
+      "sha": "ae8aa10d2b215dba3c4bbe680ca18e07eb2cac92",
+      "subject": "Retry a `let`'s rewrites after its bindings changed in `topdown`"
+    }
+  ],
+  "pr": null,
+  "ref": "martijn/tmp-let-retry-on-3a9c7e984",
+  "repo": "clash-lang/clash-compiler",
+  "updated": "2026-12-20T16:52:10+00:00"
+}
