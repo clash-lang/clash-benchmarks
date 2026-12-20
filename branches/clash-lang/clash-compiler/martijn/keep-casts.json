@@ -1,149 +1,284 @@
 {
-  "base": "9fc4bd2405c630011f2427efc34320fc650516a9",
+  "base": "3a9c7e98483a2263703dcd8add916439c93797d1",
   "commits": [
     {
-      "date": "2026-08-19",
-      "sha": "49b0f79caa47326c3ed63491c28fc5fe18fbb93b",
+      "date": "2026-12-20",
+      "sha": "fef6ad64a0460e4769551bea5b67e6ed3eb43ac2",
       "subject": "Add cast push-rule infrastructure to Clash core"
     },
     {
-      "date": "2026-08-19",
-      "sha": "2fddcf3a464749f6a9eebc5337280062160402ef",
+      "date": "2026-12-20",
+      "sha": "f4e1776d0b31266f34fdc0574f2cd428e84f2e88",
       "subject": "Teach the WHNF evaluator to evaluate casts"
     },
     {
-      "date": "2026-08-19",
-      "sha": "a58f10d13a579e8bf2ff58cc87e3d8d6ed795d65",
+      "date": "2026-12-20",
+      "sha": "460b3568625d3a3f23c63d9bf17ad3df6abcb958",
       "subject": "Make normalization and netlist generation robust to casts"
     },
     {
-      "date": "2026-08-19",
-      "sha": "6e92c71c9b7557b492e8cf0fbef241bcd8ec94fb",
+      "date": "2026-12-20",
+      "sha": "4c7d278cb142d686d4c353bc4c05c125ee835103",
       "subject": "Keep all casts when translating GHC Core to Clash Core"
     },
     {
-      "date": "2026-08-19",
-      "sha": "62df319a50c9de394762e1ddd692bf3373ab15f9",
+      "date": "2026-12-20",
+      "sha": "a1fffb663b7b8b1a8dc4eef195c8f1a392f0d0ec",
       "subject": "Translate the Signal combinators to casts; make Signal opaque"
     },
     {
-      "date": "2026-08-19",
-      "sha": "2ea7550bca9adc3db91c07b9d7f8c2972ce04ee7",
+      "date": "2026-12-20",
+      "sha": "5bddc9303e3f9f852cd7ca8dd9401bff3b69fb9f",
       "subject": "Make BiSignalIn/BiSignalOut opaque in coreView1"
     },
     {
-      "date": "2026-08-19",
-      "sha": "b43006e844100f826dbaf66a9b27fed42163afea",
+      "date": "2026-12-20",
+      "sha": "ce93c0ba1b90ca8773972a8102726fe72de44a7d",
       "subject": "Make newtypes opaque in Clash's type system"
     },
     {
-      "date": "2026-08-19",
-      "sha": "65a28f8681a572967338e47411d93c67d8318591",
+      "date": "2026-12-20",
+      "sha": "bc9d12a5559d52ae38d6e91d7ee2cb8d2a821d33",
       "subject": "Add changelog entry for Signal-as-cast and opaque newtypes"
     },
     {
-      "date": "2026-08-19",
-      "sha": "3093ddd93ab870e99605eb543b17b3db5a27c965",
+      "date": "2026-12-20",
+      "sha": "9c8f7ce52fa94fe6eb313d9a3bbfb2d5c944ef28",
       "subject": "recToLetRec: recognize self-calls under casts"
     },
     {
-      "date": "2026-08-19",
-      "sha": "a62421de0ff61f69ca61e3943ba32be3890fc589",
+      "date": "2026-12-20",
+      "sha": "9b0c10ab9051bc7d12d03acf3125c38a650a4c32",
       "subject": "Handle casts in ANF, blackbox result names, and undefined values"
     },
     {
-      "date": "2026-08-19",
-      "sha": "f2cd617fefaa98f8df5d50da9932becfcf0e1f05",
+      "date": "2026-12-20",
+      "sha": "ff20bc73aac4f581a177c8abded5432b1cf8b6aa",
       "subject": "Support top entities returning a newtype of a function type"
     },
     {
-      "date": "2026-08-19",
-      "sha": "0dcaf1497887c6168df61208a8bb6273181089ca",
+      "date": "2026-12-20",
+      "sha": "836cb1be9b325412728dbcaf5a5b325382d9a56b",
       "subject": "Only inline casts that cannot cancel otherwise"
     },
     {
-      "date": "2026-08-19",
-      "sha": "71a8e460ca7fa09adcb3928028b282405333d33f",
+      "date": "2026-12-20",
+      "sha": "3441bfcc54da0e4762f9e26ff0c826149d58cd88",
       "subject": "Don't specialize when a term argument is applied to a type variable"
     },
     {
-      "date": "2026-08-19",
-      "sha": "2c9303a4d57b0de98de52a2b168b47ee214efbce",
+      "date": "2026-12-20",
+      "sha": "c78e84a562ca25dc52406f015a4daabdd5234f1f",
       "subject": "argCastSpec: don't specialize on casts that are refl under the oracle"
     },
     {
-      "date": "2026-08-19",
-      "sha": "8045947f63c45491b22d45114be96917993396ea",
+      "date": "2026-12-20",
+      "sha": "bd57e936f44db26c1652c3d404ed131e8c236ec3",
       "subject": "Netlist: compile non-ANF single-alternative cases via projections"
     },
     {
-      "date": "2026-08-19",
-      "sha": "ba6875366a9951bcbb2544263fd863113d49c71a",
+      "date": "2026-12-20",
+      "sha": "26dcd100125ec45af993c2a0f823b869a9a5b9f5",
       "subject": "Recognize newtype-of-function types as function types"
     },
     {
-      "date": "2026-08-19",
-      "sha": "ba4a96d8819c4100fd38803f8afc514aaaa2c4bc",
+      "date": "2026-12-20",
+      "sha": "b23a9edaa4de70847f61e8bf05569a0b27bae0c6",
       "subject": "Keep binders with newtype-of-function types as separate components"
     },
     {
-      "date": "2026-08-19",
-      "sha": "2d406961a73a50b779bbeb4aa8bb9e522ceec37a",
-      "subject": "inlineCastNonRep: only apply the inline limit to recursive binders"
-    },
-    {
-      "date": "2026-08-19",
-      "sha": "5c921211af1d7e436898f409f7c82660088cde0f",
+      "date": "2026-12-20",
+      "sha": "db0e82fbeea0dba554410ae91e65236d92824ce3",
       "subject": "Run propagation and cast transformations to a fixpoint after etaTL"
     },
     {
-      "date": "2026-08-19",
-      "sha": "29b21216b029f162ed716cec4d56f43cf6d66e5e",
-      "subject": "Revert \"inlineCastNonRep: only apply the inline limit to recursive binders\""
-    },
-    {
-      "date": "2026-08-19",
-      "sha": "25140fe452162903a15ef5b59c35234cc8c4f151",
-      "subject": "Make the type-preservation check a hard error under debug-invariants"
-    },
-    {
-      "date": "2026-08-19",
-      "sha": "baf2d0672e2426171c86a64327fb62bce58f2c06",
+      "date": "2026-12-20",
+      "sha": "4e7288741c2c73b94eeed15b06366b876b7cd5be",
       "subject": "inlineCastNonRep: only respect newtype-of-function casts for OPAQUE binders"
     },
     {
-      "date": "2026-08-19",
-      "sha": "3aabefbaef944767bcc21d453dacc8df6f8c23ef",
+      "date": "2026-12-20",
+      "sha": "0084eb0ae35ce2edb76a98a9f24e1b54c9d3353f",
       "subject": "splitCastWork: bring the letrec binders into scope"
     },
     {
-      "date": "2026-08-19",
-      "sha": "641e73c40d647b8ad6dfacc04e75a4eaa0e9b23f",
+      "date": "2026-12-20",
+      "sha": "fb3c9f302b850148860c56caccda8e32385d7789",
       "subject": "Add regression tests for the keep-all-casts fixes"
     },
     {
-      "date": "2026-08-19",
-      "sha": "f572565439f14ebef1881912914abfcd8841b2f0",
+      "date": "2026-12-20",
+      "sha": "ed0c9d7cbd5eb2c6c555baf9494baa8b15798970",
       "subject": "inlineCastNonRep: share the inlined body through a worker/wrapper split"
     },
     {
-      "date": "2026-08-19",
-      "sha": "b784971fe67c7b376156ab016c7e62c3ff076d8d",
+      "date": "2026-12-20",
+      "sha": "e87d20b5e5966f37ace19a730d293bd4ed84ceb4",
       "subject": "castEqType: compare types without normalizing them first"
     },
     {
-      "date": "2026-08-19",
-      "sha": "8d7610770f20718475eff887e65a0a5fc1b6cd3c",
+      "date": "2026-12-20",
+      "sha": "ba15be8a72b3b7a891f9e4f431b3c00f37d140f0",
       "subject": "GHC2Core: beta-reduce saturated Signal combinators at translation time"
     },
     {
-      "date": "2026-08-19",
-      "sha": "1660a2ef2d5901d024b3597f8caeaff401225bf1",
-      "subject": "GHC2Core: only beta-reduce mapSignal#, appSignal#, and signal#"
+      "date": "2026-12-20",
+      "sha": "115c8980f0c474a18a76a7c16fedde4ebba0e66c",
+      "subject": "`argCastSpec`: name the bound argument like ANF does"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "5e317f2da47b23ec7a5b93c51a05325b0d43803c",
+      "subject": "Keep parameter names when specializing on a cast of a variable"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "466a6629225891eac67ae58f78d36886e764b86d",
+      "subject": "`inlineCleanup`: look through casts"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "d6c07082b7fe0ba3d21f2d4c37beb1b455e627f5",
+      "subject": "`bindConstantVar`: inline casts of local variables"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "e9bf3e57e71cb96b9c316fced336e157fdbf079f",
+      "subject": "Leave casts between types with the same representation where they are"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "fe4746ee63471277b1133cdcf71942ed9a3afe4d",
+      "subject": "Add `-fclash-no-keep-casts`"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "4ec5958dd70f27cee512b3226c5ae899e0202949",
+      "subject": "Ignore synthesis attributes when comparing the types of a cast"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "8b8320bb480d0d50e7459ed4314bee3d5dbf3a9f",
+      "subject": "`shouldSplit`: key the recursion guard on types"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "4eea6714c6fa191bb568e6383546c705f5d63c2f",
+      "subject": "`shouldSplit`: cast products that are wrapped in a newtype"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "5924af335592e6629bf850de93043ee3f28bbc4f",
+      "subject": "`mkFunInput` and DEC: look through casts"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "0a3283abbae531c19b82038c5d82f62963648c85",
+      "subject": "`etaExpansionTL`: keep the binders of a lambda under a cast"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "e341d1db415057684f1904cbd3255dc8d5c87ceb",
+      "subject": "`constantSpec`: look through casts"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "4a53bee17d1a41f3b277854f19fc61d8e0fe8349",
+      "subject": "Recognize a constant `Enable` under a cast"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "261148ea1631afabf8d0928fcf75c544feb5bd7b",
+      "subject": "`inlineCleanup`: look through ticks around a cast"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "6185e86301c9514636cafd2cdc49f80e8fd568d0",
+      "subject": "Name a result that is a cast of a user-named variable after that variable"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "8828f086546f235e8a9fc6e5f4675b6dfbfc0657",
+      "subject": "Wrap an `OPAQUE` binder that returns a signal of functions"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "37e56646aa9764384ccf04fbd434033fa2c81899",
+      "subject": "Only unroll a recursive binder under a cast where its result is demanded"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "04b9885bc8ba522f9d08b2491f5d6e4fb65aecac",
+      "subject": "`appProp`: substitute the argument of a function that only casts it"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "a6a59fd737c8cb3c7815125855b627f327b8e4f2",
+      "subject": "`appProp`: beta-reduce a lambda under a cast that unwraps a newtype"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "f92a7fa7fa47dd30eeb17888982e653dc40d439d",
+      "subject": "Add tests for designs with casts that failed or changed"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "6729492178a86419659431bdca7745f4a3e930d9",
+      "subject": "Reinterpret the bits of a cast between different types of the same size"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "42d2580d01b6c5e9a76b6a53b2e9d880d8c11a14",
+      "subject": "Update copyright years"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "9844ee27b86bc1a18c59081968f662aa719c7007",
+      "subject": "Remove unused cast helpers"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "fd97d4754bfca9f9dad37aa4f5d1aee10c0a87e5",
+      "subject": "Share one helper that strips the casts and ticks around a term"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "b134d3ab39fa7d34c9d8f9834f422f28fec6e5a3",
+      "subject": "Share one implementation of the Push and TPush rules"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "6484040219aa50ca4b693acdba6dd2667a874fa6",
+      "subject": "`inlineCastNonRep`: share the inline limit with `inlineNonRep`"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "c29159d51dea030d8ada007338550f3bf4b509b0",
+      "subject": "`kpush`: lift field types without a lifting context"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "da58c6019101ed67283ab5d01934d1390dc7b25b",
+      "subject": "Share the smart cast constructor with the translation from GHC Core"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "c19085deab3ac9aae3ca514a7194e2d13cf15498",
+      "subject": "`collapseRHSNoops`: look through casts"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "2b5cadec36c4e1ef9879ded61b3a180522c1797b",
+      "subject": "`elimCastCast`: leave misaligned casts alone"
+    },
+    {
+      "date": "2026-12-20",
+      "sha": "76a2750d29ff1b3ad1f969d259e89232f2d87f01",
+      "subject": "Drop casts that are refl under the cast-equality oracle after translation"
     }
   ],
   "pr": 3352,
   "ref": "martijn/keep-casts",
   "repo": "clash-lang/clash-compiler",
-  "updated": "2026-08-19T17:09:08+00:00"
+  "updated": "2026-12-20T10:34:16+00:00"
 }
