@@ -1,0 +1,100 @@
+{
+  "clash": {
+    "commit": "fb3c9f302b850148860c56caccda8e32385d7789",
+    "committer_date": "2026-12-20",
+    "parents": [
+      "0084eb0ae35ce2edb76a98a9f24e1b54c9d3353f"
+    ],
+    "ref": "martijn/keep-casts",
+    "repo": "clash-lang/clash-compiler",
+    "subject": "Add regression tests for the keep-all-casts fixes"
+  },
+  "machine": "oele",
+  "normalization": {
+    "benchmarks": {
+      "benchmark/tests/BundleMapRepeat.hs": {
+        "alloc_bytes": 30571895.107632093,
+        "gc_wall_s": 4.3552054794523535e-07,
+        "mean_s": 0.009209176782656505,
+        "mut_wall_s": 0.009193346947162426,
+        "stddev_s": 9.425863386954594e-05
+      },
+      "benchmark/tests/PipelinesViaFolds.hs": {
+        "alloc_bytes": 563182429.7142857,
+        "gc_wall_s": 0.0002824923571428582,
+        "mean_s": 0.1627766848636829,
+        "mut_wall_s": 0.16080889089285716,
+        "stddev_s": 0.007883506767809096
+      },
+      "examples/FIR.hs": {
+        "alloc_bytes": 29518656.313111547,
+        "gc_wall_s": 0.0,
+        "mean_s": 0.009299116052263526,
+        "mut_wall_s": 0.009269860947162424,
+        "stddev_s": 0.00011345118897452167
+      },
+      "examples/Queens.hs": {
+        "alloc_bytes": 8548301.483459083,
+        "gc_wall_s": 0.0,
+        "mean_s": 0.0028499314444327514,
+        "mut_wall_s": 0.002850790686012759,
+        "stddev_s": 2.9664918562404368e-05
+      },
+      "examples/Reducer.hs": {
+        "alloc_bytes": 1135321551.4666667,
+        "gc_wall_s": 0.0022316768666666652,
+        "mean_s": 0.28843520084396,
+        "mut_wall_s": 0.28791078200000003,
+        "stddev_s": 0.004219893778869771
+      },
+      "tests/shouldwork/Basic/AES.hs": {
+        "alloc_bytes": 421016704.8888889,
+        "gc_wall_s": 0.00014139822222222087,
+        "mean_s": 0.10703281779072167,
+        "mut_wall_s": 0.10669152777777795,
+        "stddev_s": 0.0006200050190966697
+      },
+      "tests/shouldwork/Basic/T1354B.hs": {
+        "alloc_bytes": 54340147.31428572,
+        "gc_wall_s": 1.061828571428484e-06,
+        "mean_s": 0.02223093020973732,
+        "mut_wall_s": 0.022198466533333367,
+        "stddev_s": 0.00011565657515307034
+      }
+    },
+    "skip_reason": null,
+    "status": "ok"
+  },
+  "run": {
+    "date": "2026-12-21T09:24:17+00:00",
+    "quick": false,
+    "trigger": "schedule",
+    "workflow_run_url": "https://github.com/clash-lang/clash-benchmarks/actions/runs/50768496453"
+  },
+  "schema_version": 4,
+  "toolchain": {
+    "container": "ghcr.io/clash-lang/nixos-bittide-hardware:2026-05-11",
+    "ghc_version": "9.10.3"
+  },
+  "wire_demo": {
+    "bittide_rev": "bea4b627b2daaba2009d52e73b7c709d859094e8",
+    "overlays": [],
+    "runs": [
+      {
+        "alloc_bytes": 131828652416,
+        "gc_cpu_s": 8.128,
+        "gc_wall_s": 5.384,
+        "max_live_bytes": 578457104,
+        "mut_cpu_s": 49.952,
+        "mut_wall_s": 48.682,
+        "netlist_s": 1.844,
+        "normalization_s": 40.619,
+        "num_gcs": 2937,
+        "peak_mb": 1543,
+        "total_s": 48.384
+      }
+    ],
+    "skip_reason": null,
+    "status": "ok"
+  }
+}
