@@ -640,10 +640,25 @@
       "date": "2026-12-17",
       "sha": "dbf4a964e94e406f6debf034454c9823b8f6e72c",
       "subject": "Merge pull request #3597 from clash-lang/mergify/copy/1.10/pr-3588"
+    },
+    {
+      "date": "2026-12-23",
+      "sha": "a1d5658a8838f4b5b0d497752785705debe902a5",
+      "subject": "Load plugins enabled in `OPTIONS_GHC` pragmas (#3604) (#3606)"
+    },
+    {
+      "date": "2026-12-23",
+      "sha": "236aa565765e36296dfaaebf128f5517f9439bd8",
+      "subject": "Fix `clashi` HDL commands on GHC 9.14 (#3593) (#3607)"
+    },
+    {
+      "date": "2026-12-23",
+      "sha": "c017be052754b3a3b04de4f155d01935fc3797ae",
+      "subject": "Normalize under `AnnType` and `AppTy` in `normalizeType` (#3589) (#3608)"
     }
   ],
   "pr": null,
   "ref": "1.10",
   "repo": "clash-lang/clash-compiler",
-  "updated": "2026-12-17T23:01:27+00:00"
+  "updated": "2026-12-23T18:11:22+00:00"
 }
