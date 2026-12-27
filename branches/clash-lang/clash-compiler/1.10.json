@@ -655,10 +655,15 @@
       "date": "2026-12-23",
       "sha": "c017be052754b3a3b04de4f155d01935fc3797ae",
       "subject": "Normalize under `AnnType` and `AppTy` in `normalizeType` (#3589) (#3608)"
+    },
+    {
+      "date": "2026-12-27",
+      "sha": "7a62d21f2e430888c9fc22c91d0ba676f0d4e2fc",
+      "subject": "Fix DEC replacing the wrong application in let-bindings (#3615) (#3616)"
     }
   ],
   "pr": null,
   "ref": "1.10",
   "repo": "clash-lang/clash-compiler",
-  "updated": "2026-12-23T18:17:34+00:00"
+  "updated": "2026-12-27T23:06:46+00:00"
 }
