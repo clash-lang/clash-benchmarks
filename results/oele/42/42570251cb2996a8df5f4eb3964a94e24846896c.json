@@ -1,0 +1,86 @@
+{
+  "clash": {
+    "commit": "42570251cb2996a8df5f4eb3964a94e24846896c",
+    "committer_date": "2026-12-30",
+    "parents": [
+      "c5a7b1496a8fe60f0bdce97f0d954dfad78885f6"
+    ],
+    "ref": "martijn/fuzzing-fixes",
+    "repo": "clash-lang/clash-compiler",
+    "subject": "Only stop inlining recursive functions at the inline limit"
+  },
+  "machine": "oele",
+  "normalization": {
+    "benchmarks": {
+      "benchmark/tests/BundleMapRepeat.hs": {
+        "alloc_bytes": 30465265.56302521,
+        "gc_wall_s": 0.0,
+        "mean_s": 0.009847821094107688,
+        "mut_wall_s": 0.009808476399159664,
+        "stddev_s": 0.00014963659484729818
+      },
+      "benchmark/tests/PipelinesViaFolds.hs": {
+        "alloc_bytes": 434892299.3333333,
+        "gc_wall_s": 0.00020249319444444006,
+        "mean_s": 0.11715316791170542,
+        "mut_wall_s": 0.11693505049999992,
+        "stddev_s": 0.00022104854019896084
+      },
+      "examples/FIR.hs": {
+        "alloc_bytes": 27112536.58500914,
+        "gc_wall_s": 0.0,
+        "mean_s": 0.008628769788689665,
+        "mut_wall_s": 0.008613371976234,
+        "stddev_s": 8.671328080012172e-05
+      },
+      "examples/Queens.hs": {
+        "alloc_bytes": 15943433.157281553,
+        "gc_wall_s": 0.0,
+        "mean_s": 0.004770184392220291,
+        "mut_wall_s": 0.0047505200019417404,
+        "stddev_s": 7.362143188469984e-05
+      },
+      "examples/Reducer.hs": {
+        "alloc_bytes": 1496344816.0,
+        "gc_wall_s": 0.002106043000000013,
+        "mean_s": 0.39790699588290107,
+        "mut_wall_s": 0.39551352390000005,
+        "stddev_s": 0.0009900078812493617
+      },
+      "tests/shouldwork/Basic/AES.hs": {
+        "alloc_bytes": 427703262.2222222,
+        "gc_wall_s": 0.00013050822222222537,
+        "mean_s": 0.1064577335173123,
+        "mut_wall_s": 0.10626483448888896,
+        "stddev_s": 0.00034266012968219435
+      },
+      "tests/shouldwork/Basic/T1354B.hs": {
+        "alloc_bytes": 59325400.336842105,
+        "gc_wall_s": 3.0255000000002423e-06,
+        "mean_s": 0.0240814126038074,
+        "mut_wall_s": 0.024059797142105273,
+        "stddev_s": 0.00012749454859468945
+      }
+    },
+    "skip_reason": null,
+    "status": "ok"
+  },
+  "run": {
+    "date": "2026-12-30T13:58:58+00:00",
+    "quick": false,
+    "trigger": "dispatch",
+    "workflow_run_url": "https://github.com/clash-lang/clash-benchmarks/actions/runs/52763772088"
+  },
+  "schema_version": 4,
+  "toolchain": {
+    "container": "ghcr.io/clash-lang/nixos-bittide-hardware:2026-05-11",
+    "ghc_version": "9.10.3"
+  },
+  "wire_demo": {
+    "bittide_rev": "bea4b627b2daaba2009d52e73b7c709d859094e8",
+    "overlays": [],
+    "runs": [],
+    "skip_reason": "bittide-hardware does not build",
+    "status": "skipped"
+  }
+}
