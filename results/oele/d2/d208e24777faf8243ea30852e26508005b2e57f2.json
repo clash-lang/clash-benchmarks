@@ -14,62 +14,62 @@
     "benchmarks": {
       "benchmark/tests/BundleMapRepeat.hs": {
         "alloc_bytes": 30465278.65362035,
-        "gc_wall_s": 4.6442270058705543e-07,
-        "mean_s": 0.009268732744531492,
-        "mut_wall_s": 0.009239522483365958,
-        "stddev_s": 0.00011805559643487472
+        "gc_wall_s": 4.897769080234711e-07,
+        "mean_s": 0.009171813497715146,
+        "mut_wall_s": 0.0091535765890411,
+        "stddev_s": 7.828773580682239e-05
       },
       "benchmark/tests/PipelinesViaFolds.hs": {
         "alloc_bytes": 434892299.3333333,
-        "gc_wall_s": 0.00021134980555555702,
-        "mean_s": 0.12053212758979671,
-        "mut_wall_s": 0.11781892450000025,
-        "stddev_s": 0.012932339133378339
+        "gc_wall_s": 0.0002137018055555557,
+        "mean_s": 0.1153905606881294,
+        "mut_wall_s": 0.11521470363888892,
+        "stddev_s": 0.00017194146587776077
       },
       "examples/FIR.hs": {
         "alloc_bytes": 27112536.58500914,
         "gc_wall_s": 0.0,
-        "mean_s": 0.008652257629036673,
-        "mut_wall_s": 0.008674101177330898,
-        "stddev_s": 0.0005202171320654056
+        "mean_s": 0.008697014738583883,
+        "mut_wall_s": 0.008719023537477145,
+        "stddev_s": 0.0005473713597642971
       },
       "examples/Queens.hs": {
-        "alloc_bytes": 15943433.157281553,
+        "alloc_bytes": 15943433.05631068,
         "gc_wall_s": 0.0,
-        "mean_s": 0.004717261672352761,
-        "mut_wall_s": 0.004697845098058258,
-        "stddev_s": 7.640026280680079e-05
+        "mean_s": 0.004696730130687942,
+        "mut_wall_s": 0.004693935531067957,
+        "stddev_s": 4.346871578362461e-05
       },
       "examples/Reducer.hs": {
         "alloc_bytes": 1496344816.0,
-        "gc_wall_s": 0.0021344136999999984,
-        "mean_s": 0.38998372402663034,
-        "mut_wall_s": 0.3878464212999999,
-        "stddev_s": 0.0006996907056285431
+        "gc_wall_s": 0.0021258258999999947,
+        "mean_s": 0.38998616552756477,
+        "mut_wall_s": 0.38770071690000024,
+        "stddev_s": 0.0006298103884006417
       },
       "tests/shouldwork/Basic/AES.hs": {
         "alloc_bytes": 427594036.62222224,
-        "gc_wall_s": 0.0001304379777777815,
-        "mean_s": 0.1057610670853623,
-        "mut_wall_s": 0.10573145393333334,
-        "stddev_s": 0.00031148332206773103
+        "gc_wall_s": 0.00013126820000000094,
+        "mean_s": 0.10537511857712684,
+        "mut_wall_s": 0.10510266075555579,
+        "stddev_s": 0.000563378095880996
       },
       "tests/shouldwork/Basic/T1354B.hs": {
         "alloc_bytes": 59325400.336842105,
-        "gc_wall_s": 2.9573894736836366e-06,
-        "mean_s": 0.024156604631091833,
-        "mut_wall_s": 0.024054911736842214,
-        "stddev_s": 0.0005649678818825238
+        "gc_wall_s": 2.7561210526313266e-06,
+        "mean_s": 0.024134093970888407,
+        "mut_wall_s": 0.024101944768420935,
+        "stddev_s": 0.00017927305652745953
       }
     },
     "skip_reason": null,
     "status": "ok"
   },
   "run": {
-    "date": "2026-12-30T15:11:36+00:00",
+    "date": "2026-12-30T15:16:08+00:00",
     "quick": false,
     "trigger": "dispatch",
-    "workflow_run_url": "https://github.com/clash-lang/clash-benchmarks/actions/runs/52776965002"
+    "workflow_run_url": "https://github.com/clash-lang/clash-benchmarks/actions/runs/52776973751"
   },
   "schema_version": 4,
   "toolchain": {
