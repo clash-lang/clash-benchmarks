@@ -93,402 +93,402 @@
     },
     {
       "date": "2026-12-30",
-      "sha": "c7a21e185be1497593bb7eac128ea8f9209a17e8",
+      "sha": "fb7d28c9896fddd70862404c76783c3f9ab631e4",
       "subject": "Don't name projected fields after holes in a template"
     },
     {
       "date": "2026-12-30",
-      "sha": "ed3d9a95c2030bd250ef86ee298727a80cb722eb",
+      "sha": "089b4c3d592807f8d4e60b3690f894f96d0dd8c9",
       "subject": "Share the evaluation of an applied primitive"
     },
     {
       "date": "2026-12-30",
-      "sha": "6bae49849c440af024a6e6aedb3d1b32b3c8df33",
+      "sha": "9b8ba9c028e98ab37705fae601435b3a3f8f827c",
       "subject": "Never replace a function by a top entity with the same definition"
     },
     {
       "date": "2026-12-30",
-      "sha": "aed40e198178b11ee446e63bfd28e2d8feb71e3f",
+      "sha": "4b215aaeed41f9539e3c3f8ee62d6e60a8fb9fab",
       "subject": "Reduce `dataToTag#` of values that aren't representable"
     },
     {
       "date": "2026-12-30",
-      "sha": "21c4bf648eaa6980f3145105c1f01e93eb35d0a8",
+      "sha": "480394869d7a217de8446bf10b9d0100d73f5ca9",
       "subject": "Handle polymorphic function results in `reducePrim`"
     },
     {
       "date": "2026-12-30",
-      "sha": "a14f6c9e480f26d2b627b06ea059bb5fac0100cb",
+      "sha": "48614311031de598d2263d90a85ae5eadda992f8",
       "subject": "Look through `Signal` in the index type of `!!` and `replace`"
     },
     {
       "date": "2026-12-30",
-      "sha": "9912d1607e875e69828ade0ed25415c8fc6b7bef",
+      "sha": "58dacb731f0f247cb31787be4ff1d6489ee6e880",
       "subject": "Reduce primitives that rearrange vectors and trees of non-representable values"
     },
     {
       "date": "2026-12-30",
-      "sha": "2d9a9dc23a4c92a1e2046995d0a1cb2bb402366c",
+      "sha": "05091270dc1011651d86a954546ae6df3a216e9a",
       "subject": "Unroll `reverse`, `rotateRightS` and others in arguments that have to be constant"
     },
     {
       "date": "2026-12-30",
-      "sha": "163c2d9ee03b23f4b593069dc9d208cf7602a253",
+      "sha": "899a3386fc804c60ccf0744811438512c2e30ea6",
       "subject": "Use blocking assignments for `~VAR` in sequential code"
     },
     {
       "date": "2026-12-30",
-      "sha": "f2802ce617de9b7bc8ec1b641a8fc0f8d59ae685",
+      "sha": "8650eaba9ee3b797e2a40c307220cbb93ef954ca",
       "subject": "Give nested let-bound variables unique names in the netlist"
     },
     {
       "date": "2026-12-30",
-      "sha": "855dc414172ee7a0d1a3ebbc0e78b12dbdcc8ed2",
+      "sha": "26eedab9fd76d4553a3f8d280c7b85b0d1e82697",
       "subject": "Take apart nested initial states of `mealyIO`"
     },
     {
       "date": "2026-12-30",
-      "sha": "1d3ca71f4aac0da0c882e870f373cfc66c5b18d8",
+      "sha": "07251030671e57358f20d1d25d02c371035c3ce6",
       "subject": "Make `shouldSplitTy` a top-level function"
     },
     {
       "date": "2026-12-30",
-      "sha": "7c0a16fb87706e5684681169caf3c383237c1544",
+      "sha": "d8db26b3dddf6ba01bb73ae66be6826b2d1b7657",
       "subject": "Give an error if a register is selected at run time"
     },
     {
       "date": "2026-12-30",
-      "sha": "0ff656a7dade7d5a8c2405f8deb404ea98a33b54",
+      "sha": "6a2a7eb4119b69ce57356942048c0361437aeaa4",
       "subject": "Give an error for cyclic variables in sequential code"
     },
     {
       "date": "2026-12-30",
-      "sha": "3b080f8adc9f5647ea666c9a99719634dca8df93",
+      "sha": "13fa9ecc76f0cacee973168a21e245b037a6c7ba",
       "subject": "DEC: look up the operations worth sharing in a set"
     },
     {
       "date": "2026-12-30",
-      "sha": "6e234e143aa89ffae92121a38fa1147befa9f2ef",
+      "sha": "460bbe7beeb4d8396b0e7f00ef202ca98fc2cee5",
       "subject": "Don't share multiplications and divisions by powers of two in DEC"
     },
     {
       "date": "2026-12-30",
-      "sha": "51bdc859fe88886f616c1cec562f67fe929f457c",
+      "sha": "606c820efcad72a3ccf5f0808b89d69d72402edd",
       "subject": "Share multiplications and divisions on `Word` and sized `Int` types between alternatives"
     },
     {
       "date": "2026-12-30",
-      "sha": "0152f8906408eb6e014c53b5d89dcde6c8b461aa",
+      "sha": "2ad256624d23fc124ea04e43443c5fe931b3aba0",
       "subject": "Keep names on calls that are shared between alternatives"
     },
     {
       "date": "2026-12-30",
-      "sha": "67afcff13b15f6ca1fb9e7c9ca6a40001c5300a9",
+      "sha": "d5eab3f7c17c042bdf2e1724ac206125f6c6fd86",
       "subject": "Don't lift local functions out of their scope in DEC"
     },
     {
       "date": "2026-12-30",
-      "sha": "640a721ff5803b3919e0d915e0310c2aec627602",
+      "sha": "359d50224b44f8509981734ea1ed6d0bc0bf7fc0",
       "subject": "Don't select clocks and resets with a multiplexer in DEC"
     },
     {
       "date": "2026-12-30",
-      "sha": "3c1ace0ea1842f2ceb5c219fd97ea44350311497",
+      "sha": "0863660f4851fac7986b4671a356dbe9a3e638c3",
       "subject": "Don't create combinational loops in DEC"
     },
     {
       "date": "2026-12-30",
-      "sha": "b5db282c7df5355437855b8976dff80b37aeb470",
+      "sha": "70bf01568e86965dd4cdbb88eb48f02d91a97ac4",
       "subject": "Check all alternatives of a case-expression in `isWorkFree`"
     },
     {
       "date": "2026-12-30",
-      "sha": "91e79250d5953c9f52b182d74bf49175ee4c9d6b",
+      "sha": "eb4348e035d09139589f75157e73b5bc7a7feb4b",
       "subject": "Don't treat primitives passed as arguments as work-free"
     },
     {
       "date": "2026-12-30",
-      "sha": "b16b6e34bf493a35f2ba297ccc458a3dfb8c204e",
+      "sha": "2ae5e9214a44332998295124851929739142d3f3",
       "subject": "Look through newtypes in `isWorkFree`"
     },
     {
       "date": "2026-12-30",
-      "sha": "42398cf2824ceb0287481250d4e64e13ac711612",
+      "sha": "92732970004317f77038a66ced26304d0a1b4676",
       "subject": "Don't lift let-bindings that do work before their type is known"
     },
     {
       "date": "2026-12-30",
-      "sha": "77ba8e435159eee145bb810df7ccdf7ee989e974",
+      "sha": "a54b5cce2061dc41b365e31af8af0a379a910985",
       "subject": "Evaluate constants before copying them in `bindConstantVar`"
     },
     {
       "date": "2026-12-30",
-      "sha": "2064960c30e579afe86714b9b16c247f22e3a9f7",
+      "sha": "d940094f69ff4b37cd0de7a7a13bac4ca6c8e054",
       "subject": "Clean up copies of clocks after `separateArguments`"
     },
     {
       "date": "2026-12-30",
-      "sha": "406df27c3ca051f5d0daed1258f9c10dd3d28de7",
+      "sha": "e279548eabf305f47df151b1a29cf8c5dbf48392",
       "subject": "`separateArguments`: support partial applications"
     },
     {
       "date": "2026-12-30",
-      "sha": "dbef2bbddf20e1d1e4d222a93be68cad672419ac",
+      "sha": "88418a09522dc0b26df3e2fc52c5c56bfdfe66a4",
       "subject": "`separateArguments`: look through newtypes in the type of the callee"
     },
     {
       "date": "2026-12-30",
-      "sha": "b57c5aa7f632916f9050ef31885c40a62d42568b",
+      "sha": "3ed2fd4af1f294beff19065e894455b1704ae9c5",
       "subject": "Inline products that are rebuilt from separated arguments"
     },
     {
       "date": "2026-12-30",
-      "sha": "69cdf9858e373615da723b811ae1256bda597640",
+      "sha": "97888f7347db049c3436b74bd1ea18ada95f15b1",
       "subject": "Leave synthesis attributes out of the types of fields"
     },
     {
       "date": "2026-12-30",
-      "sha": "6b4f6d93031af99266ca1d42d47b822b18b46193",
+      "sha": "b96d86faa0ac0fcdbafc0a2e30a956abb09f2353",
       "subject": "Look through synthesis attributes on data types"
     },
     {
       "date": "2026-12-30",
-      "sha": "5108a2d74beccb10517c5c049ccd01a84c945fa9",
+      "sha": "5b8db899fde4a705af20a9be68a79fcb146127b3",
       "subject": "Translate constructors in function arguments with `mkDcApplication`"
     },
     {
       "date": "2026-12-30",
-      "sha": "20e1fd05cd9c425e4251ffa84688c18e8d44f8e6",
+      "sha": "246ee924def1aa167e3949b5230f1b0199938f91",
       "subject": "Translate `case` expressions in arguments of `SimIO` actions"
     },
     {
       "date": "2026-12-30",
-      "sha": "887a089bc84732b7588ab1e69526617d6244b12b",
+      "sha": "36d02847dbd04a25a18a8f8c7426bbbf06ee21bb",
       "subject": "Declare pattern variables of `SimIO` alternatives"
     },
     {
       "date": "2026-12-30",
-      "sha": "596329363d08894556ea402035e726efe87a4085",
+      "sha": "c2bd9445ce9e8ca5df31258cd702e669aba4589e",
       "subject": "Translate let-expressions with any result in `SimIO`"
     },
     {
       "date": "2026-12-30",
-      "sha": "cf0a42b9dffb3518c46a49179ed68f7f487c3ab4",
+      "sha": "893d798656df090041a4478dd54b060b77faa937",
       "subject": "Factor out the assignment of the result of a `SimIO` action"
     },
     {
       "date": "2026-12-30",
-      "sha": "adb8beb952b357ce61fc965e27ff61a658b53eca",
+      "sha": "e304408ac67da7a1fd7b1ca70a95982e44a41d91",
       "subject": "Translate `fmap` and `<*>` on `SimIO`"
     },
     {
       "date": "2026-12-30",
-      "sha": "392ab7522aa058a2ffe0432d43057c45801db0fb",
+      "sha": "90b0f9576c082b2ffb8200bfe33ce68df0f38195",
       "subject": "Accept eta-reduced continuations in `SimIO`"
     },
     {
       "date": "2026-12-30",
-      "sha": "b95a935543f794fa84aa2563d0918a60c6d91e4f",
+      "sha": "f3a991621c0ff1aa457ae2067ba90583fed8a3b1",
       "subject": "Don't copy registers out of the state of `mealyIO`"
     },
     {
       "date": "2026-12-30",
-      "sha": "c5cf3a57ef040c1cd8549c2f39e41a19405f0496",
+      "sha": "dbcf9808e16386546e965c4e5e3a1f834c252ec8",
       "subject": "Don't assign zero-width inputs of `mealyIO`"
     },
     {
       "date": "2026-12-30",
-      "sha": "e5193f1bed64abfc936bab1f1c930f0b5d6e65da",
+      "sha": "039fca68f248e449c3234b1b0b39494c139afeb6",
       "subject": "Write to the file in the template of `putChar`"
     },
     {
       "date": "2026-12-30",
-      "sha": "6762a533e97fb2e1d5b084e0c9c7d3b6e2bc0a38",
+      "sha": "ddaf5e84993c346f8a7749ee1f86d39f2ee96804",
       "subject": "Look through source locations in `mealyIO`"
     },
     {
       "date": "2026-12-30",
-      "sha": "84eb7a48ef78c9c2a4ddbe5731774898eb5bc1bc",
+      "sha": "0d74be686e3634a0001cb87b5700109077c16ad5",
       "subject": "Use custom bit representations in `case` statements of `mealyIO`"
     },
     {
       "date": "2026-12-30",
-      "sha": "6938d18ce24420261f6c3147da90839ee2920c65",
+      "sha": "7cb169ed95fdce09ff9f75fe56ba671cdfd1a61c",
       "subject": "Fix the width of `bit` on `Integer` in (System)Verilog"
     },
     {
       "date": "2026-12-30",
-      "sha": "4b7903b93ef023c8252854b99ca3ccc4081fe344",
+      "sha": "2ab37cc067eb54b45ed8aa74a715e3e10072d8de",
       "subject": "Put parentheses around negative literals in templates"
     },
     {
       "date": "2026-12-30",
-      "sha": "7ffd631426c68a874f281ec7fee04128e0bf0b40",
+      "sha": "53c6646ec1af7585d79e8a8e668a0cf68df2525a",
       "subject": "Fix `resize` to `Signed 1` in (System)Verilog"
     },
     {
       "date": "2026-12-30",
-      "sha": "06d141985acfcae4b2b610788d23e146e43ec54a",
+      "sha": "ea637c9ecbd01b6b3672f570e2f4ba2baaef4d5c",
       "subject": "Leave empty vectors out of the HDL of `++`"
     },
     {
       "date": "2026-12-30",
-      "sha": "de57a1e0acebc4feef4f51015eab45403b169196",
+      "sha": "e7bb9b7b285d588625a971b14d85abe2eb759428",
       "subject": "Evaluate comparisons of `Integer` and `Natural` constants of 2^64 and up"
     },
     {
       "date": "2026-12-30",
-      "sha": "6d7297aa88ae52729bf98f256768c33510e80d1f",
+      "sha": "b88148c9954240a9af568d2890f2d442aac8f7ae",
       "subject": "Evaluate bit operations on `Natural` constants of 2^64 and up"
     },
     {
       "date": "2026-12-30",
-      "sha": "615bb789478633740c14c9ca1ec3d0224cc8ed49",
+      "sha": "a1e563d522030aff1124f4c5a63b018a2eaf174a",
       "subject": "Evaluate `.&.`, `.|.`, `xor` and `testBit` on `Natural` constants"
     },
     {
       "date": "2026-12-30",
-      "sha": "5127f781492d453abe828fe1066a1d75d335c1f8",
+      "sha": "4f7b8b0b1bc1619e211cd034cfb3810468942fcb",
       "subject": "Evaluate case-expressions on string literals"
     },
     {
       "date": "2026-12-30",
-      "sha": "51eaad195156fe5c8382580efe4d9c5ec4168321",
+      "sha": "535e9b533e74cde2f31c965d4fd92ff05b64a3ca",
       "subject": "Don't generate port names that the user already uses"
     },
     {
       "date": "2026-12-30",
-      "sha": "f48b76b254de353426f131b4ce8f094133419ad0",
+      "sha": "709a85dbd62200b2c9f0634b2bbe896b99630411",
       "subject": "Generate names for unnamed ports"
     },
     {
       "date": "2026-12-30",
-      "sha": "9c5719ff275c432375e0a904af757228d8c15504",
+      "sha": "cd747f06ce280aba39331565f74f01b3110e9b63",
       "subject": "Support `~TYPEL` on vectors of zero-width elements"
     },
     {
       "date": "2026-12-30",
-      "sha": "dbbd58f2b7a98c02b401bd8e93df6693495665df",
+      "sha": "8782efd73e22dd12131fb00d43ae0e13b62fa8fd",
       "subject": "Only treat numbers as constant indices in (System)Verilog"
     },
     {
       "date": "2026-12-30",
-      "sha": "4402f3de98c33486e4302997a00f5168055b7a0a",
+      "sha": "83959b5dc529675d0014d3c56d419d9bf16117d0",
       "subject": "Allow arguments of enclosing functions in nested higher-order primitives"
     },
     {
       "date": "2026-12-30",
-      "sha": "a5c6f82fe7fd4ae919973d504fa5ef84e6101d44",
+      "sha": "0dd62bc3f7301bfd9b3f3b29c78b1031dddc6870",
       "subject": "Evaluate a case-expression without a matching alternative to undefined"
     },
     {
       "date": "2026-12-30",
-      "sha": "9cc26c686fbeb3c66872c2d81a495f3cd4703d63",
+      "sha": "3c1bc7b4057c5f00ef7be05337fc9b82f92024c9",
       "subject": "Match a literal of a number type with a constructor pattern in the evaluator"
     },
     {
       "date": "2026-12-30",
-      "sha": "7b34ac915cbf8226ef608df2e80cf73d948afca2",
+      "sha": "44859aaa12de61c3cde92adfc97c61d6a0546891",
       "subject": "Handle `Signed 0` in the evaluation rules of `minBound`, `maxBound` and `resize`"
     },
     {
       "date": "2026-12-30",
-      "sha": "f7d5e05d18279c70e0d15ef1b378ee046b03f477",
+      "sha": "75b22e53f1da01df971b3ae6885ecab15eebf2c7",
       "subject": "`topLet`: rename a shadowing non-recursive binder"
     },
     {
       "date": "2026-12-30",
-      "sha": "07699c603d1e70ae9107bda82b260080844e3bac",
+      "sha": "82707a9cd2048a30c3bf35c432f53dabfeea18a0",
       "subject": "Bind the subject of a case-expression before DEC copies it"
     },
     {
       "date": "2026-12-30",
-      "sha": "8fb243bf1ebdbc77f2d9566d012133211d578ce6",
+      "sha": "643e28dd551b0a1eb5b68ffbacd66af0395bc4c2",
       "subject": "Build recursive let-bindings in alternatives once"
     },
     {
       "date": "2026-12-30",
-      "sha": "255ed8a487bdbdf7e5083a13d01709272f1e466f",
+      "sha": "09f23226f05cc386d00ae13e0e3c54e8c9c31dc5",
       "subject": "Don't capture free variables of the subject in `xOptimize`"
     },
     {
       "date": "2026-12-30",
-      "sha": "38b630bcfe0c2fbfd3a0eb5f3116cf6e8883d010",
+      "sha": "e53047c33bbead1e6fd71b84da2d60d5ce04d120",
       "subject": "Check the variables of all patterns in `caseOneAlt`"
     },
     {
       "date": "2026-12-30",
-      "sha": "12013bb71bb63a6d17f3372bb3db2fdc45afa933",
+      "sha": "ae983f30916c247e7e2a8ed10cc59fab0029b4fa",
       "subject": "Keep ticks on the subject in `caseCase`"
     },
     {
       "date": "2026-12-30",
-      "sha": "dedf08f1b6251c59390fe67a4f1974918f006e7e",
+      "sha": "95a3ac1ae38f8a11f5c3d17b26f357a89e21704d",
       "subject": "Solve more type equalities of existential type variables in `solveEq`"
     },
     {
       "date": "2026-12-30",
-      "sha": "d4117482d03dcd6a43290fa4ef73d2ffd375c07f",
+      "sha": "65c5a8230a2ee0e27c16ac20212f2136c39f4698",
       "subject": "Always unroll `foldr` over vectors of fewer than two elements"
     },
     {
       "date": "2026-12-30",
-      "sha": "7be2803f08c991c94cbf5722b02cc1b7fd4b472b",
+      "sha": "1a275cad6053f1f2d9287e2fa25720804cd58a95",
       "subject": "Keep the type of a partially applied `map` over an empty vector"
     },
     {
       "date": "2026-12-30",
-      "sha": "e52211b92169f4ef594a9bbf691b2658b4e4c992",
+      "sha": "25aa343cfbfd13dc3b9b4a0f07dabb23335896ea",
       "subject": "Limit the length of component names"
     },
     {
       "date": "2026-12-30",
-      "sha": "7be78d390f90ac715e20681cabf58c494dba5e96",
+      "sha": "69dd6395471e4653f2fb1214cd05b1b42fe824fe",
       "subject": "`zeroWidthTypeElem`: look through newtypes in fields"
     },
     {
       "date": "2026-12-30",
-      "sha": "d167e7e5e495768b18c6498b695a80d9734086d8",
+      "sha": "9b0fca377a260c709699ab3f2f0822fcc672a7e8",
       "subject": "Report mutually recursive components after normalization"
     },
     {
       "date": "2026-12-30",
-      "sha": "2625811f8df7503f1eeabbe88657d0a21e2cbaba",
+      "sha": "bd03882d94e5f2148bbd6d6910391ed78052c109",
       "subject": "`flattenNode`: don't eta-reduce calls to top entities"
     },
     {
       "date": "2026-12-30",
-      "sha": "4775079d30ea176b05545b087750ee14ed2ab815",
+      "sha": "a6bb7ea3da98e2f89d9f66d44eb6b74dcdda69a3",
       "subject": "`appProp`: rename in-scope binders before moving arguments under them"
     },
     {
       "date": "2026-12-30",
-      "sha": "e0012dd8f97d870997fc74a0cd6a20289c1aeee5",
+      "sha": "f2c88b2ead2adffeadd9bf8fd66b79d63815649b",
       "subject": "Evaluate calls to top entities with type equality constraints"
     },
     {
       "date": "2026-12-30",
-      "sha": "23756f58d8d07daa6e547a618f4a55030b224f7c",
+      "sha": "fe42ca3cad9b92afd01f6b43e7dadc3fe75ddc0b",
       "subject": "Use the instantiated types of multiple results"
     },
     {
       "date": "2026-12-30",
-      "sha": "7c7325d5247033a62215a200de29ead223f5b022",
+      "sha": "0d24c1671180a148c20d1ea3cb0b39a810e6b389",
       "subject": "Use blocking assignments for variables in sequential code"
     },
     {
       "date": "2026-12-30",
-      "sha": "c7bf6eadb24272b2eac16b5550eb24868b912c51",
+      "sha": "2cb25361dcae8a25075d063f7c1eb6a3f873d47c",
       "subject": "Support vectors of custom products in SystemVerilog"
     },
     {
       "date": "2026-12-30",
-      "sha": "10c858d02cfa908d63933d93f9f40cb8a8d30252",
+      "sha": "95d4ab89508ef8260d9348676254e30541e4e8ff",
       "subject": "Only stop inlining recursive functions at the inline limit"
     }
   ],
   "pr": 3621,
   "ref": "martijn/fuzzing-fixes",
   "repo": "clash-lang/clash-compiler",
-  "updated": "2026-12-30T15:43:58+00:00"
+  "updated": "2026-12-30T15:45:52+00:00"
 }
